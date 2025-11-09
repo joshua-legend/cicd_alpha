@@ -33,6 +33,11 @@ app.get("/greet/:name", (req, res) => {
   res.send(`Hello, ${name}!`);
 });
 
+// 간단한 GET endpoint 4
+app.get("/goodbye", (req, res) => {
+  res.send("Goodbye, CI/CD World!");
+});
+
 // Echo endpoint
 app.post("/echo", (req, res) => {
   res.json(req.body);
